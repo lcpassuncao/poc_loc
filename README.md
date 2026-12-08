@@ -1,4 +1,5 @@
-<img src='https://github.com/Databricks-BR/startkit/raw/main/images/startkit_head.png'></img>
+
+<img src="https://raw.githubusercontent.com/lcpassuncao/poc_loc/main/images/localiza_logo.png"></img>
 
 
 </br></br>

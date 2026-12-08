@@ -1,6 +1,6 @@
 -- Databricks notebook source
 -- MAGIC %md
--- MAGIC <img src="https://raw.githubusercontent.com/Databricks-BR/startkit/main/images/startkit_logo.png">
+-- MAGIC <img src="https://raw.githubusercontent.com/lcpassuncao/poc_loc/main/images/localiza_logo.png">
 
 -- COMMAND ----------
 
@@ -9,7 +9,7 @@
 -- MAGIC
 -- MAGIC | versão | data | autor | e-mail | alterações |
 -- MAGIC | --- | --- | --- | --- | --- |
--- MAGIC | 1.0 | 15-OUT-2024 | Luis Assunção | luis.assuncao@databricks.com | Primeira versão  |
+-- MAGIC | 1.0 | 08-dez-2026 | Luis Assunção | luis.assuncao@databricks.com | Primeira versão  |
 
 -- COMMAND ----------
 

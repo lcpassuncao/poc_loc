@@ -1,6 +1,10 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
-# MAGIC <img src="https://raw.githubusercontent.com/Databricks-BR/startkit/main/images/startkit_logo.png">
+# MAGIC <img src="https://raw.githubusercontent.com/lcpassuncao/poc_loc/main/images/localiza_logo.png">
 
 # COMMAND ----------
 

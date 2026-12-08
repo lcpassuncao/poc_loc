@@ -1,6 +1,10 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
-# MAGIC <img src="https://raw.githubusercontent.com/Databricks-BR/startkit/main/images/startkit_logo.png">
+# MAGIC <img src="https://raw.githubusercontent.com/lcpassuncao/poc_loc/main/images/localiza_logo.png">
 
 # COMMAND ----------
 
@@ -24,10 +28,6 @@ dbdemos.install('mlops-end2end')
 
 # COMMAND ----------
 
-dbdemos.install('lakehouse-fsi-credit')
-
-# COMMAND ----------
-
 # Data Governance (UC)
 dbdemos.install('delta-sharing-airlines', path='./Data Governance (UC)/', overwrite = True)
 dbdemos.install('uc-01-acl', path='./Data Governance (UC)/', overwrite = True)
@@ -35,18 +35,6 @@ dbdemos.install('uc-02-external-location', path='./Data Governance (UC)/', overw
 dbdemos.install('uc-03-data-lineage', path='./Data Governance (UC)/', overwrite = True)
 dbdemos.install('uc-04-system-tables', path='./Data Governance (UC)/', overwrite = True)
 dbdemos.install('uc-05-upgrade', path='./Data Governance (UC)/', overwrite = True)
-
-# COMMAND ----------
-
-dbdemos.install('delta-lake',overwrite = True)
-
-# COMMAND ----------
-
-dbdemos.install('feature-store',overwrite = True)
-
-# COMMAND ----------
-
-dbdemos.install('pandas-on-spark',overwrite = True)
 
 # COMMAND ----------
 

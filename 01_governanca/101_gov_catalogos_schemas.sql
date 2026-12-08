@@ -1,7 +1,6 @@
 -- Databricks notebook source
--- MAGIC
 -- MAGIC %md
--- MAGIC <img src="https://raw.githubusercontent.com/Databricks-BR/startkit/main/images/startkit_logo.png">
+-- MAGIC <img src="https://raw.githubusercontent.com/lcpassuncao/poc_loc/main/images/localiza_logo.png">
 
 -- COMMAND ----------
 
@@ -11,7 +10,7 @@
 -- MAGIC
 -- MAGIC | versão | data | autor | e-mail | alterações |
 -- MAGIC | --- | --- | --- | --- | --- |
--- MAGIC | 1.0 | 20-nov-2024 | Luis Assunção | luis.assuncao@databricks.com | Primeira versão  |
+-- MAGIC | 1.0 | 08-dez-2026 | Luis Assunção | luis.assuncao@databricks.com | Primeira versão  |
 
 -- COMMAND ----------
 
@@ -31,13 +30,10 @@
 
 -- COMMAND ----------
 
-create catalog if not exists bronze_prd COMMENT 'Camada Bronze Produção - Dados não tratados';
-create catalog if not exists silver_prd COMMENT 'Camada Silver Produção - Dados enriquecidos';
-create catalog if not exists gold_prd COMMENT 'Camada Gold Produção - Dados de Negócio';
+create catalog if not exists bronze COMMENT 'Camada Bronze - Dados não tratados';
+create catalog if not exists silver COMMENT 'Camada Silver - Dados enriquecidos';
+create catalog if not exists gold COMMENT 'Camada Gold - Dados de Negócio';
 
-create catalog if not exists bronze_dev COMMENT 'Camada Bronze Desenvolvimento - Dados não tratados';
-create catalog if not exists silver_dev COMMENT 'Camada Silver Desenvolvimento - Dados enriquecidos';
-create catalog if not exists gold_dev COMMENT 'Camada Gold Desenvolvimento - Dados de Negócio';
 
 
 -- COMMAND ----------
@@ -48,19 +44,14 @@ create catalog if not exists gold_dev COMMENT 'Camada Gold Desenvolvimento - Dad
 
 -- COMMAND ----------
 
-use catalog bronze_dev;
+use catalog bronze;
 
 
 create schema if not exists salesforce COMMENT 'Dados do sistema SALESFORCE';
 
 create schema if not exists sap COMMENT 'Dados do sistema SAP';
 
-use catalog bronze_prd;
 
-
-create schema if not exists salesforce COMMENT 'Dados do sistema SALESFORCE';
-
-create schema if not exists sap COMMENT 'Dados do sistema SAP';
 
 
 -- COMMAND ----------
@@ -71,19 +62,14 @@ create schema if not exists sap COMMENT 'Dados do sistema SAP';
 
 -- COMMAND ----------
 
-use catalog silver_dev;
+use catalog silver;
 
 
 create schema if not exists salesforce COMMENT 'Dados do sistema SALESFORCE';
 
 create schema if not exists sap COMMENT 'Dados do sistema SAP';
 
-use catalog silver_prd;
 
-
-create schema if not exists salesforce COMMENT 'Dados do sistema SALESFORCE';
-
-create schema if not exists sap COMMENT 'Dados do sistema SAP';
 
 -- COMMAND ----------
 
@@ -93,7 +79,7 @@ create schema if not exists sap COMMENT 'Dados do sistema SAP';
 
 -- COMMAND ----------
 
-use catalog gold_dev;
+use catalog gold;
 
 create SCHEMA if not exists corporativo;
 create SCHEMA if not exists diretoria;
@@ -106,16 +92,4 @@ create SCHEMA if not exists rh;
 create SCHEMA if not exists fiscal;
 create SCHEMA if not exists marketing;
 
-use catalog gold_prd;
-
-create SCHEMA if not exists corporativo;
-create SCHEMA if not exists diretoria;
-create SCHEMA if not exists clinica;
-create SCHEMA if not exists operacao;
-create SCHEMA if not exists financeiro;
-create SCHEMA if not exists comercial;
-create SCHEMA if not exists contabil;
-create SCHEMA if not exists rh;
-create SCHEMA if not exists fiscal;
-create SCHEMA if not exists marketing;
 
